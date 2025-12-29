@@ -1,0 +1,122 @@
+.casino-card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 24px;
+    width: 334px;
+    max-height: 490px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    box-shadow: 0px 4px 4px rgba(0,0,0,0.25);
+}
+.casino-card-logo {
+    border-radius: 8px;
+    background-color: #000;
+    height: 181px;
+    max-width: 286px;
+    display: flex;
+    align-items: center;  
+    justify-content: center; 
+}
+.casino-card-logo img {
+    width: 207px;
+    min-height: 48px;
+    display: block;
+}
+.casino-card-stats {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 16px;
+    align-items: start;
+}
+/* .casino-card h3 {
+    margin-top: 0;
+    color: #0073aa;
+    font-size: 18px;
+} */
+.casino-card-stats img{
+    vertical-align: top;
+    /* padding-top: 3px; */
+    width: 15px;
+}
+.stat-item {
+    display: flex;
+    gap: 4px;
+    align-items: flex-start;
+}
+.stat-icon {
+    font-size: 20px;
+    color: #000;
+    line-height: 1;
+    margin-top: 3px;
+}
+.stat-label {
+    font-size: 12px;
+    line-height: 1.3;
+    color: #000;
+    margin: 0em!important;
+}
+.stat-value {
+    font-size: 18px;
+    font-weight: bold;
+    min-height: 27px;
+    color: #000;
+    font-family: 'Lato', sans-serif;
+    margin: 0 !important;
+}
+.casino-card-btn {
+    display: block;
+    text-align: center;
+    background: #29a643;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    grid-column: span 2;
+    font-family: 'Lato', sans-serif;
+    margin-top: 12px;
+}
+.casino-card-btn:hover{
+    color: #ccc;
+}
+.casino-error{
+    text-align: center;
+}
+/* Landscape changes*/
+@media screen and (min-width: 768px) and (max-width: 1200px){
+    .casino-card-landscape .casino-card-logo{
+        width: 40%;
+        height: auto !important;
+    }
+    .casino-card-landscape{
+        max-width: 98%;
+        display:flex; 
+        gap:20px;
+    }
+     .casino-card-landscape .casino-card-stats{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+@media screen and (min-width: 1200px){
+    .casino-card-landscape .casino-card-logo{
+        width: 40%;
+        height: auto !important;
+    }
+    .casino-card-landscape{
+        max-width: 65%; 
+        display:flex; 
+        gap:20px;
+    }
+    .casino-card-landscape .casino-card-stats{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+.casino-card.casino-card-landscape .casino-card-btn{
+      grid-column: 1 / -1;
+}
+.casino-card-landscape .casino-card-logo img{
+    height: auto !important;
+}
